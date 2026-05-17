@@ -1,4 +1,4 @@
-# @appneural/plugin-ssl
+# @appneural/cli-plugin-ssl
 
 plugin-ssl plugin for APPNEURAL CLI
 
